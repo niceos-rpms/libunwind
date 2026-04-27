@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:libunwind:libunwind:*:*:*:*:*:*:*:*",
+      "reason": "github libunwind/libunwind"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "libtool",
+      "make"
+    ],
+    "Requires": [
+      "libunwind(x86-64) = 1.8.2-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libunwind@1.8.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "48a67362c2ea23a551b5302052b2905f6ef0e764a9cbc46a2a0f6bf4c1f950e5",
+  "metadata_format": 2,
+  "package_dir": "libunwind",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libunwind.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libunwind-1.8.2.tar.gz",
+        "gost12": "6a9ef480f49e77d986f4999482c72036a12d8be21a4cedcc8421814f149cacbe",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libunwind-1.8.2.tar.gz",
+        "remote_url": "https://github.com/libunwind/libunwind/releases/download/v1.8.2/libunwind-1.8.2.tar.gz",
+        "sha256": "7f262f1a1224f437ede0f96a6932b582c8f5421ff207c04e3d9504dfa04c8b82",
+        "size": 979922,
+        "token": "https://github.com/libunwind/libunwind/releases/download/v1.8.2/libunwind-1.8.2.tar.gz",
+        "wanted": "libunwind-1.8.2.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.8.2-1",
+    "gost12": "8a5bd8513704242649d2acb58e26558b9f33d17d44efb8682a7585f1ce752831",
+    "license": "X11",
+    "name_tag": "libunwind",
+    "preprocessed_sha256": "8d173ecf4806f803e82f75be22986361d498cc9fcd4f85aafc891245cd478139",
+    "release": "1",
+    "sha256": "5c6ab812a559242fabed8a6785aaf5209c99b390f9daab030f995bb1b23e5f55",
+    "summary": "A library for determining the call stack of programs",
+    "url": "https://www.nongnu.org/libunwind/",
+    "version": "1.8.2"
+  },
+  "upstream_hints": {
+    "github": [
+      "libunwind/libunwind"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "www.nongnu.org"
+    ]
+  }
+}

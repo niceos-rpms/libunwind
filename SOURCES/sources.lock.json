@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libunwind-1.8.2.tar.gz",
+      "gost12": "6a9ef480f49e77d986f4999482c72036a12d8be21a4cedcc8421814f149cacbe",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libunwind-1.8.2.tar.gz",
+      "remote_url": "https://github.com/libunwind/libunwind/releases/download/v1.8.2/libunwind-1.8.2.tar.gz",
+      "sha256": "7f262f1a1224f437ede0f96a6932b582c8f5421ff207c04e3d9504dfa04c8b82",
+      "size": 979922,
+      "token": "https://github.com/libunwind/libunwind/releases/download/v1.8.2/libunwind-1.8.2.tar.gz",
+      "wanted": "libunwind-1.8.2.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libunwind",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.8.2-1",
+    "name": "libunwind",
+    "release": "1",
+    "version": "1.8.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libunwind.spec",
+    "gost12": "8a5bd8513704242649d2acb58e26558b9f33d17d44efb8682a7585f1ce752831",
+    "preprocessed_sha256": "8d173ecf4806f803e82f75be22986361d498cc9fcd4f85aafc891245cd478139",
+    "sha256": "5c6ab812a559242fabed8a6785aaf5209c99b390f9daab030f995bb1b23e5f55"
+  }
+}

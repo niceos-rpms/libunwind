@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.nongnu.org/libunwind/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "X11"
+          }
+        }
+      ],
+      "name": "libunwind",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libunwind"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.8.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5c6ab812a559242fabed8a6785aaf5209c99b390f9daab030f995bb1b23e5f55"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "48a67362c2ea23a551b5302052b2905f6ef0e764a9cbc46a2a0f6bf4c1f950e5"
+        }
+      ],
+      "purl": "pkg:rpm/libunwind@1.8.2-1",
+      "type": "library",
+      "version": "1.8.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7f262f1a1224f437ede0f96a6932b582c8f5421ff207c04e3d9504dfa04c8b82"
+        }
+      ],
+      "name": "libunwind-1.8.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/libunwind/libunwind/releases/download/v1.8.2/libunwind-1.8.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libunwind-1.8.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.nongnu.org/libunwind/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "X11"
+          }
+        }
+      ],
+      "name": "libunwind",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libunwind"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.8.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5c6ab812a559242fabed8a6785aaf5209c99b390f9daab030f995bb1b23e5f55"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "48a67362c2ea23a551b5302052b2905f6ef0e764a9cbc46a2a0f6bf4c1f950e5"
+        }
+      ],
+      "purl": "pkg:rpm/libunwind@1.8.2-1",
+      "type": "library",
+      "version": "1.8.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
